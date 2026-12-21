@@ -1,5 +1,3 @@
-<a href="https://github.com/wiksas?tab=repositories"><img src="assets/banner.png" width="100%" alt="Wiktor Sasnal (wiksas), all repositories"></a>
-
 I build web apps in PHP and JavaScript, and systems projects in C.
 
 ## KOMOREBI
