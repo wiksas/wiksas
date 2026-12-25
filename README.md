@@ -1,7 +1,5 @@
 I build web apps in PHP and JavaScript, and systems projects in C.
 
-![Profile views](https://komarev.com/ghpvc/?username=wiksas&label=Profile+views&color=c40d12&style=flat)
-
 <a href="https://github.com/wiksas?tab=repositories"><img src="assets/stats.svg" width="100%" alt="wiksas's GitHub stats, updated daily: current and longest streak, contributions per day over the last 90 days, commits, active days, pull requests and public repositories."></a>
 
 ## KOMOREBI
