@@ -6,11 +6,13 @@ I build web apps in PHP and JavaScript, and systems projects in C.
 
 ## KOMOREBI
 
-<a href="https://github.com/wiksas/wdpai-project"><img src="assets/komorebi.gif" width="100%" alt="KOMOREBI on a computer and a phone: scrolling through a bonsai collection, then switching between the light and dark theme."></a>
+<a href="https://github.com/wiksas/wdpai-project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/komorebi-still.webp"><img src="assets/komorebi.svg" width="100%" alt="KOMOREBI on a computer and a phone: watering a dry bonsai in the collection, opening a tree's card with its year in rings, scanning a photo that points to underwatering, bending a branch on a 3D model, ticking off today's tasks, visiting another keeper's profile, then switching to the dark theme."></picture></a>
 
-A care journal for people who keep bonsai. Each tree gets its own card with photos and history, plus a care schedule worked out from the rules for its species. If the leaves look wrong, upload a photo and a vision model running locally suggests a likely cause and what to do next.
+A care journal for people who keep bonsai. The collection puts the tree that needs you most at the top. Each tree has its own card with moisture, photos and history, and rings that show which month to prune, repot or wire that species.
 
-The studio turns a photo of your tree into a 3D model, so you can bend or cut a branch there before you touch the real one. You can also open your profile to other keepers and see their trees.
+If the leaves or the soil look wrong, upload a photo. A vision model running locally suggests a likely cause and what to do next, and the steps go into your schedule. The schedule itself follows the 24 seasons of the old Japanese calendar.
+
+The studio turns a photo of your tree into a 3D model. Turn it around, bend or remove a branch, and it writes down the plan before you touch the real tree. You can also open your profile to other keepers and see their trees.
 
 I wrote it in plain PHP 8.3 with my own MVC layer, on PostgreSQL and Docker. The interface is in Polish and English.
 
