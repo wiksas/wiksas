@@ -18,7 +18,7 @@ I wrote it in plain PHP 8.3 with my own MVC layer, on PostgreSQL and Docker. The
 
 ## Marry with Harp
 
-<a href="https://marrywithharp.pl/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/marry-with-harp-still.webp"><img src="assets/marry-with-harp.webp" width="100%" alt="marrywithharp.pl on a computer and a phone, scrolling from the opening photo of the harpist through her story and recordings to the gallery."></picture></a>
+<a href="https://marrywithharp.pl/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/marry-with-harp-still.webp"><img src="assets/marry-with-harp.svg" width="100%" alt="marrywithharp.pl on a computer and a phone, scrolling from the opening photo of the harpist through her story and recordings to the gallery."></picture></a>
 
 The website of Justyna Sasnal, who plays the Celtic harp at weddings in and around Kraków. Couples can listen to her recordings, look through the repertoire and packages, and ask about their date.
 
