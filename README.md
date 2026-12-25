@@ -34,7 +34,7 @@ A scoreboard for squash that you keep by the court. Tap the player who won the r
 
 Finished matches show how each game went, rally by rally. They feed the statistics too: head-to-head record, Elo ranking, points won on serve, longest streaks and comebacks.
 
-It runs in the browser on a phone, Apple Watch and computer, and works offline. Share a link and your devices show the same matches. Each match is an append-only log, so points tapped on two devices merge and neither overwrites the other. It is plain JavaScript with no framework, and the interface is in Polish. I'm also writing a native [Apple Watch app](https://github.com/wiksas/squash-licznik/tree/watch-app) in Swift.
+It runs in the browser on a phone, Apple Watch and computer, and works offline. Share a link and your devices show the same matches. Each match is an append-only log, so points tapped on two devices merge and neither overwrites the other. It is plain JavaScript with no framework, and you can switch the interface between Polish and English. I'm also writing a native Apple Watch app in Swift.
 
 [Open the counter](https://wiksas.github.io/squash-licznik/)
 
