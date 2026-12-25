@@ -1,4 +1,4 @@
-// Draws assets/stats.svg from the GitHub API. Run daily by .github/workflows/stats.yml.
+// Draws assets/stats.svg from the GitHub API. Run every 3 hours by .github/workflows/stats.yml.
 import { writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 

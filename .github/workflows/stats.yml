@@ -2,7 +2,8 @@ name: Update stats
 
 on:
   schedule:
-    - cron: "17 3 * * *"
+    # Several runs a day: GitHub can start scheduled jobs hours late or skip them.
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
