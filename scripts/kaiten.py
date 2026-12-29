@@ -183,16 +183,17 @@ for pos in range(P):
         bites = anim([(t, (1,)), (t + 2.2, (1,)), (t + 2.4, (.7,)), (t + 3.6, (.7,)), (t + 3.8, (0,)), (t + 6, (0,)), (t - .06, (0,)), (t - .05, (1,))], "scale({})")
         served.append(f'<g transform="translate({x:.1f} {y:.1f})"><g class="l" {move}>{plate(PLATES.get(price), price > 20)}<g class="l" {bites}>{FOOD[food]}</g></g></g>')
 
-# Belt plates: one shared path animation, each slot a second behind the next
+# Belt plates: one shared path animation, each slot a second behind the next.
+# A plate rolls into position k during second k, so it is in front of the cook when he puts it down.
 stops = []
 SUB = 6
 for k in range(P):
     for i in range(SUB + 1):
         f = i / SUB
         q = 4 * f ** 3 if f < .5 else 1 - (-2 * f + 2) ** 3 / 2
-        x, y, _ = at(k + q)
+        x, y, _ = at(k - 1 + q)
         stops.append(f"{(k + MOVE * f) / P * 100:.3f}%{{transform:translate({x:.1f}px,{y:.1f}px)}}")
-x, y, _ = at(0)
+x, y, _ = at(-1)
 css.append("@keyframes go{" + "".join(stops) + f"to{{transform:translate({x:.1f}px,{y:.1f}px)}}}}.p{{animation:go {P}s linear infinite}}")
 for c, e, food, price in plan:
     on = c + .5
